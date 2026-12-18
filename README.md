@@ -16,6 +16,7 @@ The map frame is widened to the west so every sketch sits on the map:
 | Folder | Contents |
 | --- | --- |
 | `map/` | `salida-draft2-mockup.jpg`: the mock-up. `salida-draft2-with-sketches.svg` / `.pdf`: the same, layered and editable. `salida-draft2-base-standin.jpg`: the stand-in base map. `designer-draft1-base.jpg`: the designer's first draft as received. The `.jgw` and `.prj` files georeference the two draft 2 JPGs (EPSG:3857). |
+| `map/draft1/` | The first mock-up on the designer's own map: four sketches on the map and the six off-map sketches along the bottom beside the title (JPG, plus layered SVG and PDF). It uses the earlier sketch set, with the trail-sign Methodist sketch and the Buena Vista hike. |
 | `data/` | `places.geojson`: sketch pins with titles and sketch file names. `map-extent.geojson`: the proposed frame. `continental-divide-approx.geojson`: hand-traced line used on the mock-up. Also `places.csv`, `places.kml`, and `placement.csv` (pin positions as pixels and as a percentage of the map frame). |
 | `sketches/` | The ten badges as SVG (masters), vector PDF and 1200 px PNG, in the map's colors. |
 | `docs/` | Word document with the coordinates, sketches and the mock-up. |
