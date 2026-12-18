@@ -6,9 +6,8 @@ const R = 6378137, W = 2576, H = 1932, FRAME = [96, 96, 2479, 1578];
 const BB = [-11845507.0, 4636878.0, -11793186.9, 4669416.2];
 const fwd = (lat, lon) => [R * lon * Math.PI / 180, R * Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360))];
 const px = (lat, lon) => { const m = fwd(lat, lon); return [FRAME[0] + (m[0] - BB[0]) / (BB[2] - BB[0]) * (FRAME[2] - FRAME[0]), FRAME[1] + (BB[3] - m[1]) / (BB[3] - BB[1]) * (FRAME[3] - FRAME[1])]; };
-const PTS = { '01': [38.42770, -106.17070], '02': [38.50200, -106.02700], '03': [38.45420, -106.27700], '04': [38.59720, -106.19690], '05': [38.56005, -106.03755],
-  '06': [38.51191, -106.33315], '07': [38.54727, -105.99366], '08': [38.42722, -106.14585], '09': [38.54161, -105.98709], '11': [38.61920, -106.23930] };
-const ON = { '11': [740, 330], '04': [1400, 270], '06': [270, 740], '03': [520, 1330], '01': [1080, 1240], '08': [1660, 1300], '02': [1840, 1120], '05': [1750, 400], '07': [2170, 300], '09': [2340, 990] };
+const PTS = JSON.parse(fs.readFileSync(__dirname + '/places.json', 'utf8')).reduce((o, p) => (o[p.n] = [p.lat, p.lon], o), {});
+const ON = { '11': [740, 330], '04': [1330, 990], '06': [270, 740], '03': [520, 1330], '01': [1080, 1240], '08': [1660, 1300], '02': [1840, 1120], '05': [1750, 400], '07': [2170, 300], '09': [2340, 990] };
 const S_ON = 0.36;
 function txt(str, x, y, size, font, fill, ls = 0.12, rot = 0) { const o = { letterSpacing: ls }; const w = font.getAdvanceWidth(str, size, o) - ls * size;
   return `<path d="${font.getPath(str, x - w / 2, y, size, o).toPathData(1)}" fill="${fill}"${rot ? ` transform="rotate(${rot} ${x} ${y})"` : ''}/>`; }
@@ -28,6 +27,7 @@ const DIV = [[38.634, -106.392], [38.607, -106.376], [38.585, -106.384], [38.565
 L.labels.push(`<polyline points="${DIV.map(p => p.map(v => v.toFixed(1)).join(',')).join(' ')}" fill="none" stroke="${C.ink}" stroke-width="2.4" stroke-dasharray="3 9" stroke-linecap="round" opacity="0.8"/>`);
 { const [x, y] = px(38.572, -106.392); L.labels.push(halo(txt('CONTINENTAL DIVIDE', x, y + 60, 15, CAPS_FONT_LIGHT, C.ink, 0.3, 80))); }
 for (const m of META) {
+  if (!ON[m.file.slice(0, 2)]) continue;
   const n = m.file.slice(0, 2), p = PTS[n], pin = px(p[0], p[1]), [cx, cy] = ON[n], s = S_ON, r = 262 * s, d = Math.hypot(pin[0] - cx, pin[1] - cy);
   L.lines.push(`<line x1="${pin[0].toFixed(1)}" y1="${pin[1].toFixed(1)}" x2="${(cx + (pin[0] - cx) * r / d).toFixed(1)}" y2="${(cy + (pin[1] - cy) * r / d).toFixed(1)}" stroke="${C.ink}" stroke-width="2.2" stroke-linecap="round"/>`);
   L.pins.push(`<circle id="pin-${n}" cx="${pin[0].toFixed(1)}" cy="${pin[1].toFixed(1)}" r="8" fill="${C.ink}" stroke="${C.paper}" stroke-width="3"/>`);

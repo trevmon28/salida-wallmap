@@ -264,4 +264,30 @@ S.s11 = (s) => { // Mt. Shavano hike: family at the trailhead by the truck
   s.person(300, 790, 330, { jacket: C.olive, pants: C.black, hat: 'cap', hatColor: C.khaki, back: false, wide: 0.34, noLegs: true, torsoBottom: 660 });
 };
 delete S.s10;
+S.s12 = (s) => { // Upper Badger Creek hike: creek in a pinon-juniper valley, four hikers on the trail
+  s.rect(0, 0, 600, 600, '#d6e4ea');
+  s.cloud(30, 140, 200, 50); s.cloud(330, 110, 230, 60);
+  s.mountains(290, [[-10, 270], [90, 240], [180, 262], [280, 226], [380, 250], [470, 230], [610, 256]], C.farMtn, 0.2);
+  s.poly([[-10, 286], [610, 284], [610, 360], [-10, 360]], C.sage, { strokeWidth: 1.2 });
+  s.poly([[-10, 300], [90, 262], [200, 300], [260, 330], [-10, 380]], C.midMtn, { strokeWidth: 1.5 });
+  s.poly([[610, 290], [500, 258], [400, 300], [340, 336], [610, 390]], C.midMtn, { strokeWidth: 1.5 });
+  s.poly([[-10, 340], [140, 320], [300, 350], [460, 326], [610, 340], [610, 610], [-10, 610]], C.dryGrass, { strokeWidth: 1.5 });
+  // creek winding toward the viewer
+  s.poly([[290, 352], [312, 352], [340, 400], [300, 450], [380, 520], [420, 610], [300, 610], [282, 530], [228, 456], [270, 402]], C.water, { strokeWidth: 1.5 });
+  for (const [x, y] of [[300, 380], [278, 440], [320, 500], [350, 570]]) s.line(x, y, x + 22, y, { stroke: '#e8f2f6', strokeWidth: 1.4 });
+  // pinon and juniper on the hillsides
+  for (const [x, y, w] of [[60, 350, 44], [130, 340, 36], [200, 372, 30], [430, 352, 40], [520, 346, 48], [570, 372, 34], [40, 470, 70], [560, 470, 80]]) s.bush(x, y, w, x % 3 ? C.forestDark : C.forest);
+  for (const [x, b, h] of [[95, 360, 70], [480, 352, 80]]) s.pine(x, b, h, C.forestDark);
+  // bighorn sheep on the far ridge
+  s.ellipse(470, 238, 22, 11, C.wood, { strokeWidth: 1 }); s.circle(482, 230, 8, C.wood, { strokeWidth: 1 });
+  s.curve([[480, 226], [488, 220], [488, 230]], { strokeWidth: 1.6 });
+  // trail along the creek
+  s.curve([[90, 640], [150, 560], [195, 480], [230, 420], [255, 380]], { stroke: C.dirt, strokeWidth: 20, roughness: 0.6 });
+  s.curve([[90, 640], [150, 560], [195, 480], [230, 420], [255, 380]], { stroke: C.ink, strokeWidth: 1, roughness: 0.8 });
+  // four hikers walking up the trail, seen from behind
+  s.person(238, 416, 58, { jacket: C.red, pants: C.black, hat: 'cap', hatColor: C.gray, back: true, backpack: C.olive });
+  s.person(216, 458, 78, { jacket: C.teal, pants: C.khaki, hat: 'hair', hair: C.hair, back: true, hairLong: C.hair });
+  s.person(186, 520, 110, { jacket: C.navy, pants: C.black, hat: 'cap', hatColor: C.olive, back: true, backpack: C.woodDark });
+  s.person(146, 618, 160, { jacket: C.olive, pants: C.gray, hat: 'bucket', hatColor: C.khaki, back: true, backpack: C.gray });
+};
 module.exports = S;

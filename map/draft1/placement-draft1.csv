@@ -1,0 +1,12 @@
+number,title,latitude,longitude,status,pin_x_px,pin_y_px,pin_x_pct_of_map_frame,pin_y_pct_of_map_frame,miles_from_salida,direction_from_salida,draft_badge_centre_x_px,draft_badge_centre_y_px,draft_badge_diameter_px
+01,Christmas Tree Hunt,38.42770,-106.17070,off map,,,,,11.9,southwest,665,1718,173
+02,Methodist Mountain Trails,38.50200,-106.02700,on map,653,1466,23.4,92.4,2.7,southwest,960,1370,210
+03,Monarch Crest Ride,38.45420,-106.27700,off map,,,,,16.0,west-southwest,435,1718,173
+04,Golden Aspens,38.44350,-106.15150,off map,,,,,10.4,southwest,1700,1718,173
+05,Christmas at the House,38.56005,-106.03755,on map,505,459,17.2,24.5,2.7,northwest,300,640,210
+06,Tubing at Monarch,38.51191,-106.33315,off map,,,,,18.2,west,205,1718,173
+07,Above Salida,38.54727,-105.99366,on map,1121,681,43.0,39.5,0.9,north-northeast,1290,430,210
+08,O'Haver Lake Paddle,38.42722,-106.14585,off map,,,,,10.9,southwest,895,1718,173
+09,"New Year's Eve on ""S"" Mountain",38.54161,-105.98709,on map,1213,779,46.9,46.1,0.8,northeast,1545,700,210
+11,Mt. Shavano Hike,38.61920,-106.23930,off map,,,,,14.3,west-northwest,1990,1718,173
+12,Upper Badger Creek,38.67270,-105.84860,off map,,,,,12.5,northeast,2290,1718,173

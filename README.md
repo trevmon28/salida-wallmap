@@ -1,32 +1,38 @@
 # Salida wall map
 
-Draft poster map of the Salida, Colorado area with hand-drawn sketch badges of family places.
-This is a working draft for the map designer to finish and print.
+Two poster maps of the Salida, Colorado area with hand-drawn sketch badges of family places.
+Working drafts for Katie to finish and print.
 
-## Draft 2: wider area
+## The two maps
 
-The map frame is widened to the west so every sketch sits on the map:
+| | Map 1: town | Map 2: wide area |
+| --- | --- | --- |
+| Base | Katie's own map | Stand-in, to be re-rendered by Katie |
+| Area | about 9 x 6 miles around Salida | about 25 x 16 miles, Monarch Pass to Salida |
+| Frame (WGS84) | `data/map-1-town-extent.geojson` | `data/map-2-wide-extent.geojson` |
+| Sketches on the map | 4 (02, 05, 07, 09) | 10 (all but 12) |
+| Other sketches | 7 along the bottom beside the title, each with its distance from town | Upper Badger Creek (12) is outside the area |
+| Mock-up | `map/draft1/salida-draft1-mockup.jpg` | `map/salida-draft2-mockup.jpg` |
 
-- **Extent (WGS84):** west -106.4100, east -105.9400, south 38.4056, north 38.6343 (about 25 by 16 miles). Same frame shape as draft 1 (2383 : 1482).
-- **Takes in:** Monarch Pass and Monarch Mountain, the Continental Divide, Mount Shavano, Marshall Pass Road, O'Haver Lake, Poncha Springs and Salida.
-- **Sketches (10):** 01 Christmas tree hunt, 02 Methodist Mountain trails (bike ride), 03 Monarch Crest ride, 04 Golden aspens, 05 Christmas at the house, 06 Tubing at Monarch, 07 Above Salida, 08 O'Haver Lake paddle, 09 New Year's Eve on "S" Mountain, 11 Mt. Shavano hike. The Buena Vista hike (10) is dropped.
+## Sketches (11)
+
+01 Christmas tree hunt · 02 Methodist Mountain trails (bike ride) · 03 Monarch Crest ride · 04 Golden aspens · 05 Christmas at the house · 06 Tubing at Monarch · 07 Above Salida · 08 O'Haver Lake paddle · 09 New Year's Eve on "S" Mountain · 11 Mt. Shavano hike · 12 Upper Badger Creek. (10, the Buena Vista hike, was dropped.)
 
 ## What is here
 
 | Folder | Contents |
 | --- | --- |
-| `map/` | `salida-draft2-mockup.jpg`: the mock-up. `salida-draft2-with-sketches.svg` / `.pdf`: the same, layered and editable. `salida-draft2-base-standin.jpg`: the stand-in base map. `designer-draft1-base.jpg`: the designer's first draft as received. The `.jgw` and `.prj` files georeference the two draft 2 JPGs (EPSG:3857). |
-| `map/draft1/` | The first mock-up on the designer's own map: four sketches on the map and the six off-map sketches along the bottom beside the title (JPG, plus layered SVG and PDF). It uses the earlier sketch set, with the trail-sign Methodist sketch and the Buena Vista hike. |
-| `data/` | `places.geojson`: sketch pins with titles and sketch file names. `map-extent.geojson`: the proposed frame. `continental-divide-approx.geojson`: hand-traced line used on the mock-up. Also `places.csv`, `places.kml`, and `placement.csv` (pin positions as pixels and as a percentage of the map frame). |
-| `sketches/` | The ten badges as SVG (masters), vector PDF and 1200 px PNG, in the map's colors. |
-| `docs/` | Word document with the coordinates, sketches and the mock-up. |
-| `src/` | The scripts that drew the sketches and composed the mock-up. |
+| `map/` | Map 2 mock-up (JPG), the same layout as layered SVG and PDF, and the stand-in base map. `map/draft1/` holds the map 1 mock-up in the same formats plus its pin positions. `designer-draft1-base.jpg` is Katie's map as received. `.jgw` and `.prj` files georeference the mock-up JPGs (EPSG:3857). |
+| `data/` | `places.geojson`: all 11 pins, with titles, sketch file names and which map each falls on. `map-1-town-extent.geojson` and `map-2-wide-extent.geojson`: the two frames. `continental-divide-approx.geojson`: hand-traced line used on the map 2 mock-up. Also `places.csv`, `places.kml`, and `placement.csv` (map 2 pin positions as pixels and as a percentage of the map frame). |
+| `sketches/` | The badges as SVG (masters), vector PDF and 1200 px PNG, in the map's colors. |
+| `docs/` | Word document with both mock-ups, the coordinates and the sketches. |
+| `src/` | The scripts that drew the sketches and composed the mock-ups. |
 
-## Notes for the designer
+## Notes for Katie
 
-- **The base map in draft 2 is a stand-in**, not your map. It is built from Esri World Hillshade plus U.S. Census TIGER roads and streams, tinted to match your style, only to show the new extent and where the sketches land. Please re-render your own map at the extent in `data/map-extent.geojson`.
-- All GeoJSON is WGS84 (EPSG:4326) and opens directly in QGIS, ArcGIS, Mapbox or similar. The mock-up JPG opens georeferenced through its world file.
-- In the SVG the layers are named groups: `base-map`, `map-labels`, `title`, `leader-lines`, `pins`, `badges` (`badge-01` ... `badge-11`). Everything except the base map is vector.
+- **The map 2 base is a stand-in**, built from Esri World Hillshade plus U.S. Census TIGER roads and streams, tinted to match your style. Please re-render your own map at the extent in `data/map-2-wide-extent.geojson`.
+- All GeoJSON is WGS84 (EPSG:4326) and opens directly in QGIS, ArcGIS, Mapbox or similar.
+- In the SVGs the layers are named groups: `base-map`, `map-labels`, `title`, `leader-lines`, `pins`, `badges` (`badge-01` ... `badge-12`) and, on map 1, `off-map-notes`. Everything except the base map is vector.
 - The Continental Divide line is a rough hand trace. Replace it with authoritative data.
-- Pin 04 (golden aspens) is at the Mount Shavano / Tabeguache Peak trailhead on the Colorado Trail; the exact spot is nearby. Pin 11 is at the Mount Shavano summit, though the photo was taken at the trailhead. Pin 02 is at the Methodist Mountain trailhead.
+- Approximate pins: 04 golden aspens (a trail above Marshall Pass Road, just north of O'Haver Lake, within about 1 km) and 12 Upper Badger Creek (northeast of town, within about 2 miles). Pin 11 is the Mount Shavano summit; the photo was taken at the trailhead. Pin 02 is the Methodist Mountain trailhead.
 - Lettering in the sketches is converted to outlines, so no fonts are needed.

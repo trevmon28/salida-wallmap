@@ -1,0 +1,43 @@
+{
+ "type": "FeatureCollection",
+ "name": "map_1_town_extent",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Map 1 (Katie's town map) frame",
+    "west": -106.06673,
+    "south": 38.49552,
+    "east": -105.89686,
+    "north": 38.581
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -106.06673,
+       38.49552
+      ],
+      [
+       -105.89686,
+       38.49552
+      ],
+      [
+       -105.89686,
+       38.581
+      ],
+      [
+       -106.06673,
+       38.581
+      ],
+      [
+       -106.06673,
+       38.49552
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

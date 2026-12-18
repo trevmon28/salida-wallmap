@@ -1,11 +1,12 @@
-number,title,date,latitude,longitude,how_located,sketch_svg
-01,Christmas Tree Hunt,2020-12-06,38.4277,-106.1707,Photo GPS,sketches/svg/01 Christmas tree hunt.svg
-02,Methodist Mountain Trails,,38.502,-106.027,Methodist Mountain trailhead; ride photo not geotagged,sketches/svg/02 Methodist Mountain ride.svg
-03,Monarch Crest Ride,2021-06-30,38.4542,-106.277,"Named by Trevor; Fooses Creek trail junction, within about 200 m",sketches/svg/03 Monarch Crest ride.svg
-04,Golden Aspens,2021-10-03,38.5972,-106.1969,Mount Shavano / Tabeguache Peak trailhead on the Colorado Trail; aspens are near here (approximate),sketches/svg/04 Golden aspens.svg
-05,Christmas at the House,2021-12-25,38.56005,-106.03755,Named by Trevor; pin from satellite imagery,sketches/svg/05 Christmas at the house.svg
-06,Tubing at Monarch,2022-01-16,38.51191,-106.33315,Monarch Mountain ski area,sketches/svg/06 Tubing at Monarch.svg
-07,Above Salida,2022-05-31,38.54727,-105.99366,"Trevor's circle on the trail map, within about 50 m",sketches/svg/07 Hilltop view over Salida.svg
-08,O'Haver Lake Paddle,2022-07-26,38.42722,-106.14585,Lake center,sketches/svg/08 OHaver Lake paddle.svg
-09,"New Year's Eve on ""S"" Mountain",2025-12-31,38.54161,-105.98709,Photo GPS,sketches/svg/09 New Years Eve on S Mountain.svg
-11,Mt. Shavano Hike,,38.6192,-106.2393,Mount Shavano summit; photo taken at the trailhead,sketches/svg/11 Mt Shavano hike.svg
+number,title,date,latitude,longitude,on_map_1_town,on_map_2_wide,how_located,sketch_svg
+01,Christmas Tree Hunt,2020-12-06,38.4277,-106.1707,False,True,Photo GPS,sketches/svg/01 Christmas tree hunt.svg
+02,Methodist Mountain Trails,,38.502,-106.027,True,True,Methodist Mountain trailhead; ride photo not geotagged,sketches/svg/02 Methodist Mountain ride.svg
+03,Monarch Crest Ride,2021-06-30,38.4542,-106.277,False,True,"Named by Trevor; Fooses Creek trail junction, within about 200 m",sketches/svg/03 Monarch Crest ride.svg
+04,Golden Aspens,2021-10-03,38.4435,-106.1515,False,True,"Trail above Marshall Pass Road, just north of O'Haver Lake; approximate (within about 1 km)",sketches/svg/04 Golden aspens.svg
+05,Christmas at the House,2021-12-25,38.56005,-106.03755,True,True,Named by Trevor; pin from satellite imagery,sketches/svg/05 Christmas at the house.svg
+06,Tubing at Monarch,2022-01-16,38.51191,-106.33315,False,True,Monarch Mountain ski area,sketches/svg/06 Tubing at Monarch.svg
+07,Above Salida,2022-05-31,38.54727,-105.99366,True,True,"Trevor's circle on the trail map, within about 50 m",sketches/svg/07 Hilltop view over Salida.svg
+08,O'Haver Lake Paddle,2022-07-26,38.42722,-106.14585,False,True,Lake center,sketches/svg/08 OHaver Lake paddle.svg
+09,"New Year's Eve on ""S"" Mountain",2025-12-31,38.54161,-105.98709,True,True,Photo GPS,sketches/svg/09 New Years Eve on S Mountain.svg
+11,Mt. Shavano Hike,,38.6192,-106.2393,False,True,Mount Shavano summit; photo taken at the trailhead,sketches/svg/11 Mt Shavano hike.svg
+12,Upper Badger Creek,,38.6727,-105.8486,False,False,"Upper Badger Creek northeast of Salida; approximate (within about 2 miles), no photo",sketches/svg/12 Upper Badger Creek hike.svg
