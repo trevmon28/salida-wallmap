@@ -1,0 +1,44 @@
+{
+ "type": "FeatureCollection",
+ "name": "salida_wall_map_extent",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Draft 2 map frame",
+    "west": -106.41,
+    "south": 38.40556,
+    "east": -105.94,
+    "north": 38.63425,
+    "frame_aspect": "2383:1482"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -106.41,
+       38.40556
+      ],
+      [
+       -105.94,
+       38.40556
+      ],
+      [
+       -105.94,
+       38.63425
+      ],
+      [
+       -106.41,
+       38.63425
+      ],
+      [
+       -106.41,
+       38.40556
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

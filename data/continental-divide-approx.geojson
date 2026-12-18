@@ -1,0 +1,74 @@
+{
+ "type": "FeatureCollection",
+ "name": "continental_divide_sketch",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Continental Divide",
+    "note": "Hand-traced approximation for the mock-up only; replace with authoritative data"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -106.392,
+      38.634
+     ],
+     [
+      -106.376,
+      38.607
+     ],
+     [
+      -106.384,
+      38.585
+     ],
+     [
+      -106.372,
+      38.565
+     ],
+     [
+      -106.36,
+      38.548
+     ],
+     [
+      -106.352,
+      38.527
+     ],
+     [
+      -106.345,
+      38.505
+     ],
+     [
+      -106.3256,
+      38.4967
+     ],
+     [
+      -106.306,
+      38.4745
+     ],
+     [
+      -106.2889,
+      38.4619
+     ],
+     [
+      -106.2735,
+      38.455
+     ],
+     [
+      -106.271,
+      38.44
+     ],
+     [
+      -106.262,
+      38.422
+     ],
+     [
+      -106.252,
+      38.4056
+     ]
+    ]
+   }
+  }
+ ]
+}

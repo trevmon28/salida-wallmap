@@ -1,0 +1,186 @@
+{
+ "type": "FeatureCollection",
+ "name": "salida_wall_map_places",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.1707,
+     38.4277
+    ]
+   },
+   "properties": {
+    "number": "01",
+    "title": "Christmas Tree Hunt",
+    "label": "Marshall Pass Road \u00b7 Dec 2020",
+    "date": "2020-12-06",
+    "how_located": "Photo GPS",
+    "sketch_svg": "sketches/svg/01 Christmas tree hunt.svg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.027,
+     38.502
+    ]
+   },
+   "properties": {
+    "number": "02",
+    "title": "Methodist Mountain Trails",
+    "label": "Salida Mountain Trails",
+    "date": "",
+    "how_located": "Methodist Mountain trailhead; ride photo not geotagged",
+    "sketch_svg": "sketches/svg/02 Methodist Mountain ride.svg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.277,
+     38.4542
+    ]
+   },
+   "properties": {
+    "number": "03",
+    "title": "Monarch Crest Ride",
+    "label": "Continental Divide \u00b7 Jun 2021",
+    "date": "2021-06-30",
+    "how_located": "Named by Trevor; Fooses Creek trail junction, within about 200 m",
+    "sketch_svg": "sketches/svg/03 Monarch Crest ride.svg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.1969,
+     38.5972
+    ]
+   },
+   "properties": {
+    "number": "04",
+    "title": "Golden Aspens",
+    "label": "Colorado Trail \u00b7 Oct 2021",
+    "date": "2021-10-03",
+    "how_located": "Mount Shavano / Tabeguache Peak trailhead on the Colorado Trail; aspens are near here (approximate)",
+    "sketch_svg": "sketches/svg/04 Golden aspens.svg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.03755,
+     38.56005
+    ]
+   },
+   "properties": {
+    "number": "05",
+    "title": "Christmas at the House",
+    "label": "Falling Springs Road \u00b7 Dec 2021",
+    "date": "2021-12-25",
+    "how_located": "Named by Trevor; pin from satellite imagery",
+    "sketch_svg": "sketches/svg/05 Christmas at the house.svg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.33315,
+     38.51191
+    ]
+   },
+   "properties": {
+    "number": "06",
+    "title": "Tubing at Monarch",
+    "label": "Monarch Mountain \u00b7 Jan 2022",
+    "date": "2022-01-16",
+    "how_located": "Monarch Mountain ski area",
+    "sketch_svg": "sketches/svg/06 Tubing at Monarch.svg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.99366,
+     38.54727
+    ]
+   },
+   "properties": {
+    "number": "07",
+    "title": "Above Salida",
+    "label": "Arkansas Hills trails \u00b7 May 2022",
+    "date": "2022-05-31",
+    "how_located": "Trevor's circle on the trail map, within about 50 m",
+    "sketch_svg": "sketches/svg/07 Hilltop view over Salida.svg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.14585,
+     38.42722
+    ]
+   },
+   "properties": {
+    "number": "08",
+    "title": "O'Haver Lake Paddle",
+    "label": "O'Haver Lake \u00b7 Jul 2022",
+    "date": "2022-07-26",
+    "how_located": "Lake center",
+    "sketch_svg": "sketches/svg/08 OHaver Lake paddle.svg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.98709,
+     38.54161
+    ]
+   },
+   "properties": {
+    "number": "09",
+    "title": "New Year's Eve on \"S\" Mountain",
+    "label": "Tenderfoot Mountain \u00b7 Dec 31, 2025",
+    "date": "2025-12-31",
+    "how_located": "Photo GPS",
+    "sketch_svg": "sketches/svg/09 New Years Eve on S Mountain.svg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.2393,
+     38.6192
+    ]
+   },
+   "properties": {
+    "number": "11",
+    "title": "Mt. Shavano Hike",
+    "label": "Sawatch Range",
+    "date": "",
+    "how_located": "Mount Shavano summit; photo taken at the trailhead",
+    "sketch_svg": "sketches/svg/11 Mt Shavano hike.svg"
+   }
+  }
+ ]
+}

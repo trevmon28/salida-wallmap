@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Salida wall map places</name>
+<Placemark><name>01 Christmas Tree Hunt</name><description>Photo GPS</description><Point><coordinates>-106.1707,38.4277,0</coordinates></Point></Placemark>
+<Placemark><name>02 Methodist Mountain Trails</name><description>Methodist Mountain trailhead; ride photo not geotagged</description><Point><coordinates>-106.027,38.502,0</coordinates></Point></Placemark>
+<Placemark><name>03 Monarch Crest Ride</name><description>Named by Trevor; Fooses Creek trail junction, within about 200 m</description><Point><coordinates>-106.277,38.4542,0</coordinates></Point></Placemark>
+<Placemark><name>04 Golden Aspens</name><description>Mount Shavano / Tabeguache Peak trailhead on the Colorado Trail; aspens are near here (approximate)</description><Point><coordinates>-106.1969,38.5972,0</coordinates></Point></Placemark>
+<Placemark><name>05 Christmas at the House</name><description>Named by Trevor; pin from satellite imagery</description><Point><coordinates>-106.03755,38.56005,0</coordinates></Point></Placemark>
+<Placemark><name>06 Tubing at Monarch</name><description>Monarch Mountain ski area</description><Point><coordinates>-106.33315,38.51191,0</coordinates></Point></Placemark>
+<Placemark><name>07 Above Salida</name><description>Trevor's circle on the trail map, within about 50 m</description><Point><coordinates>-105.99366,38.54727,0</coordinates></Point></Placemark>
+<Placemark><name>08 O'Haver Lake Paddle</name><description>Lake center</description><Point><coordinates>-106.14585,38.42722,0</coordinates></Point></Placemark>
+<Placemark><name>09 New Year's Eve on "S" Mountain</name><description>Photo GPS</description><Point><coordinates>-105.98709,38.54161,0</coordinates></Point></Placemark>
+<Placemark><name>11 Mt. Shavano Hike</name><description>Mount Shavano summit; photo taken at the trailhead</description><Point><coordinates>-106.2393,38.6192,0</coordinates></Point></Placemark>
+</Document></kml>
